@@ -1,0 +1,113 @@
+/* ============================= */
+/*   Login Page – Clean Modern   */
+/* ============================= */
+
+.login-container {
+  width: 100%;
+  max-width: 380px;
+  margin: 60px auto;
+  padding: 32px;
+  background-color: #141414;
+  border-radius: 10px;
+  border: 1px solid #222;
+}
+
+.login-container h1 {
+  color: #e50914;
+  font-size: 1.9rem;
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  margin: 10px 0 6px;
+  font-size: 0.95rem;
+  color: #e5e5e5;
+}
+
+.login-form input {
+  padding: 12px;
+  background-color: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #fff;
+  transition: 0.2s ease;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #e50914;
+}
+
+/* Button */
+.login-form button {
+  margin-top: 15px;
+  padding: 12px 0;
+  background-color: #e50914;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.login-form button:hover {
+  background-color: #b20710;
+}
+
+/* Error */
+.error {
+  color: #ff4c4c;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+/* Signup Link */
+.signup-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 0.95rem;
+  color: #b3b3b3;
+}
+
+.signup-text a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 20px;
+    margin-top: 30px;
+  }
+
+  .login-container h1 {
+    font-size: 1.6rem;
+  }
+
+  .login-form input {
+    padding: 10px;
+  }
+
+  .login-form button {
+    padding: 10px 0;
+  }
+}

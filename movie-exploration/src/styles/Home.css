@@ -1,0 +1,195 @@
+/* ================= Professional Movie Explorer - Black & Red Theme ================= */
+
+:root {
+  --primary-red: #ff4444;
+  --primary-red-light: #ff6666;
+  --dark-bg: #0a0a0a;
+  --card-bg: rgba(255, 255, 255, 0.03);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ------------------- Container ------------------- */
+.home-container {
+  padding: 20px 15px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--dark-bg) 0%, #151515 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.home-container::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 50%, rgba(255, 68, 68, 0.03) 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(0, 0, 0, 0.03) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.home-container > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ------------------- Section Titles ------------------- */
+.section-title {
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--primary-red);
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--primary-red), transparent);
+  border-radius: 2px;
+}
+
+/* ------------------- Top Movies Grid ------------------- */
+.top-movies-section {
+  margin-bottom: 30px;
+  padding: 20px 10px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 68, 68, 0.2);
+  background: linear-gradient(135deg, rgba(255, 68, 68, 0.03), transparent);
+}
+
+.top-movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 5px;
+}
+
+.top-movie-card {
+  position: relative;
+  transition: var(--transition);
+}
+
+.rank-badge {
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: 32px;
+  height: 32px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-red-light) 100%);
+  color: #000; /* black text inside badge */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #000;
+  box-shadow: 0 4px 12px rgba(255, 68, 68, 0.3);
+  transition: var(--transition);
+}
+
+/* ------------------- Controls Section ------------------- */
+.controls-section {
+  margin-bottom: 25px;
+}
+
+.controls-container {
+  max-width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 68, 68, 0.2);
+  overflow: hidden;
+}
+
+.controls-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--primary-red);
+}
+
+.controls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.control-group label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.control-select {
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.05);
+  color: var(--text-primary);
+  border: 1px solid rgba(255,68,68,0.2);
+}
+
+/* ------------------- Controls Footer ------------------- */
+.controls-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.reset-btn {
+  padding: 6px 15px;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  background: linear-gradient(135deg, var(--primary-red) 0%, #cc0000 100%);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+/* ------------------- Movies Section ------------------- */
+.movies-section {
+  padding: 10px 5px;
+  max-width: 100%;
+}
+
+.no-results {
+  padding: 40px 10px;
+  font-size: 1rem;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 768px) {
+  .top-movies-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+  }
+  .controls-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .reset-btn, .results-count {
+    width: 100%;
+    text-align: center;
+  }
+}

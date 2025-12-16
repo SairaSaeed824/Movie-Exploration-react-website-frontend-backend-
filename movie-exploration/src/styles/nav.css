@@ -1,0 +1,126 @@
+/* --------------------------- */
+/* RESET & BASE STYLES         */
+/* --------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+  padding-top: 80px; /* for fixed navbar */
+}
+
+/* --------------------------- */
+/* NAVBAR                      */
+/* --------------------------- */
+.navbar {
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  background-color: var(--nav-bg);
+  color: var(--text-color);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-links a,
+.nav-links .btn,
+.nav-links .theme-toggle,
+.logout-btn {
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .btn:hover,
+.nav-links .theme-toggle:hover,
+.logout-btn:hover {
+  background-color: var(--accent-color);
+  color: var(--nav-bg);
+  transform: scale(1.05);
+}
+
+/* Theme Toggle */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --------------------------- */
+/* LIGHT THEME VARIABLES       */
+/* --------------------------- */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --nav-bg: #ff0000;       /* navbar red */
+  --accent-color: #000000; /* buttons black */
+  --button-bg: transparent;
+  --button-text: #000000;
+}
+
+/* --------------------------- */
+/* DARK THEME VARIABLES        */
+/* --------------------------- */
+[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --nav-bg: #000000;
+  --accent-color: #ff0000; /* red buttons in dark */
+  --button-bg: transparent;
+  --button-text: #ffffff;
+}
+
+/* --------------------------- */
+/* RESPONSIVE NAVBAR           */
+/* --------------------------- */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+}

@@ -1,0 +1,148 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.5;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 1rem;
+  color: #e50914;
+}
+
+a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #b0060f;
+}
+/* ============================= */
+/* 📱 Responsive Design Section  */
+/* ============================= */
+
+/* === For medium screens (like tablets, ≤ 1024px) === */
+@media (max-width: 1024px) {
+  .movie-row {
+    justify-content: center;
+    padding: 15px;
+  }
+
+  .movie-card {
+    width: 30%;
+  }
+
+  .search-container {
+    width: 70%;
+    
+  }
+
+  .Links {
+    gap: 0.8rem;
+  }
+}
+
+/* === For small tablets and large phones (≤ 768px) === */
+@media (max-width: 768px) {
+  nav {
+    padding: 0.8rem 1rem;
+  }
+
+  .nav {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .Links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .movie-card {
+    width: 45%;
+  }
+
+  .search-container {
+    top: 75px;
+    width: 80%;
+  }
+
+  .search-page {
+    padding-top: 150px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* === For mobile phones (≤ 480px) === */
+@media (max-width: 480px) {
+  nav h2 {
+    font-size: 1.2rem;
+  }
+
+  .movie-card {
+    width: 90%;
+  }
+
+  .movie-card h3 {
+    font-size: 14px;
+  }
+
+  .movie-card p {
+    font-size: 13px;
+  }
+
+  .search-container {
+    width: 90%;
+    top: 70px;
+  }
+
+  .search-container input {
+    font-size: 0.9rem;
+    padding: 10px 40px 10px 14px;
+  }
+
+  button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .Links a {
+    font-size: 0.9rem;
+  }
+
+  .search-page {
+    padding-top: 140px;
+  }
+}
